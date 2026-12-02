@@ -3342,5 +3342,230 @@
       "community-tool"
     ],
     "matches": []
+  },
+  {
+    "id": "welcome-diamond-app",
+    "timestamp": "2026-12-02T05:05:27.068630+00:00",
+    "entry_type": "welcome",
+    "repo": {
+      "name": "diamond-app",
+      "full_name": "joshnesbit/diamond-app",
+      "url": "https://github.com/joshnesbit/diamond-app",
+      "neighborhood": null,
+      "builder": null,
+      "description": "Built with Relational Builder",
+      "lineage": {
+        "studio": "thread",
+        "studio_name": "Thread Studio",
+        "note": "Built within Thread Studio, with Relational Builder."
+      }
+    },
+    "summary": "Welcome to the network, **diamond-app**! We're so excited to have you here as the latest project built with Relational Builder. Looking forward to seeing what you create and grow together with this community!",
+    "tags": [
+      "community-tool"
+    ],
+    "matches": []
+  },
+  {
+    "id": "diamond-app-commit-b63eaeb6",
+    "timestamp": "2026-12-01T20:14:50+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "diamond-app",
+      "full_name": "joshnesbit/diamond-app",
+      "url": "https://github.com/joshnesbit/diamond-app",
+      "neighborhood": null,
+      "builder": null,
+      "description": "Built with Relational Builder"
+    },
+    "change": {
+      "type": "commit",
+      "title": "Recordings are saved as files, and Community Cloud holds the door\n\nRecordings: each one is now a sin",
+      "url": "https://github.com/joshnesbit/diamond-app/commit/b63eaeb6ad1ba90f96889b641a87d3d751412ca4",
+      "significance": "highlight"
+    },
+    "summary": "Diamond's app now stores recordings as single streaming files instead of dozens of small pieces, so audio starts playing right away and sounds better with improved quality. This change also closes a gap where anyone with a login could access data directly, so now Community Cloud itself enforces that only people Diamond has approved can get in. Builders working on community tools with audio or access control will find both of these patterns worth looking at.",
+    "tags": [
+      "audio",
+      "access-control",
+      "privacy",
+      "file-storage",
+      "community-tool"
+    ],
+    "matches": [],
+    "contributor": {
+      "login": "claude",
+      "url": "https://github.com/claude"
+    }
+  },
+  {
+    "id": "diamond-app-readme-update-2026-12-01",
+    "timestamp": "2026-12-01T18:30:24+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "diamond-app",
+      "full_name": "joshnesbit/diamond-app",
+      "url": "https://github.com/joshnesbit/diamond-app",
+      "neighborhood": null,
+      "builder": null,
+      "description": "Built with Relational Builder"
+    },
+    "change": {
+      "type": "readme_update",
+      "title": "README updated",
+      "url": "https://github.com/joshnesbit/diamond-app/commit/47385201cf56a8df075d05382ede55893b010b76",
+      "significance": "mention"
+    },
+    "summary": "The diamond-app project has updated its documentation to note that it is now connected to Community Cloud for its database. This kind of shared infrastructure can make it easier for community tools to store and sync data reliably without teams having to build that layer from scratch. Other builders curious about cloud-backed storage for neighborhood projects may find this setup worth exploring.",
+    "tags": [
+      "community-tool",
+      "database",
+      "cloud-infrastructure",
+      "documentation",
+      "relational-builder"
+    ],
+    "matches": [],
+    "contributor": {
+      "login": "joshnesbit",
+      "url": "https://github.com/joshnesbit"
+    }
+  },
+  {
+    "id": "knowy--a-neighborhood-agent-pr-merged-24",
+    "timestamp": "2026-11-30T23:53:45+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "Knowy: a neighborhood agent",
+      "full_name": "The-Relational-Technology-Project/neighborhood-agent",
+      "url": "https://github.com/The-Relational-Technology-Project/neighborhood-agent",
+      "neighborhood": "Outer Sunset, San Francisco",
+      "builder": "Relational Technology Project with Outer Sunset neighbors",
+      "description": "An AI agent that acts on behalf of a place, not a person. Neighbors ask it anything, it answers from public neighborhood notes with sources, and every change it drafts waits for a steward. The code takes a place's notes as config, so any place can run its own: a house, a block, a co-op, a neighborhood."
+    },
+    "change": {
+      "type": "pr_merged",
+      "title": "Neighborhood API: read dreams in the spec's Dream shape, and dreams a place keeps itself",
+      "url": "https://github.com/The-Relational-Technology-Project/neighborhood-agent/pull/24",
+      "significance": "mention"
+    },
+    "summary": "Knowy can now read neighborhood dreams in a shared schema, pulling them from both the SEND IT! Sunset kickstarter board and from a place's own data repo. This means 23 Build-a-thon dreams from the Outer Sunset are now visible through the agent, and any neighborhood using the shared Dream shape can surface collective wishes and proposals the same way. Builders working on participatory planning or community goal-tracking now have a reusable structure for representing dreams with status, momentum, and shared dates.",
+    "tags": [
+      "neighborhood-agent",
+      "proposals",
+      "dreams",
+      "participatory-planning",
+      "neighborhood-api",
+      "data-schema"
+    ],
+    "matches": [],
+    "contributor": {
+      "login": "joshnesbit",
+      "url": "https://github.com/joshnesbit"
+    }
+  },
+  {
+    "id": "knowy--a-neighborhood-agent-readme-update-2026-11-30",
+    "timestamp": "2026-11-30T23:53:44+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "Knowy: a neighborhood agent",
+      "full_name": "The-Relational-Technology-Project/neighborhood-agent",
+      "url": "https://github.com/The-Relational-Technology-Project/neighborhood-agent",
+      "neighborhood": "Outer Sunset, San Francisco",
+      "builder": "Relational Technology Project with Outer Sunset neighbors",
+      "description": "An AI agent that acts on behalf of a place, not a person. Neighbors ask it anything, it answers from public neighborhood notes with sources, and every change it drafts waits for a steward. The code takes a place's notes as config, so any place can run its own: a house, a block, a co-op, a neighborhood."
+    },
+    "change": {
+      "type": "readme_update",
+      "title": "README updated",
+      "url": "https://github.com/The-Relational-Technology-Project/neighborhood-agent/commit/ffe38c391a9f84b4cc7b1d0a1ff90a2181aff091",
+      "significance": "highlight"
+    },
+    "summary": "Knowy now reads neighborhood dreams and plans in a shared format, picking up details like who dreamed it, how many neighbors are needed and by when, and how to get involved. This means a place's own collection of dreams and proposals can live alongside its other notes and flow naturally into what Knowy knows and can answer questions about. Other builders working on mutual aid, cooperative planning, or resource-matching tools may find the Dream shape worth adopting as a common way to describe community proposals.",
+    "tags": [
+      "neighborhood-agent",
+      "mutual-aid",
+      "shared-schema",
+      "community-planning",
+      "place-based-ai",
+      "interoperability"
+    ],
+    "matches": [],
+    "contributor": {
+      "login": "joshnesbit",
+      "url": "https://github.com/joshnesbit"
+    }
+  },
+  {
+    "id": "neighborhood-api-pr-merged-2",
+    "timestamp": "2026-11-30T23:53:42+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "neighborhood-api",
+      "full_name": "The-Relational-Technology-Project/neighborhood-api",
+      "url": "https://github.com/The-Relational-Technology-Project/neighborhood-api",
+      "neighborhood": null,
+      "builder": null,
+      "description": "Creating an API for our neighborhoods"
+    },
+    "change": {
+      "type": "pr_merged",
+      "title": "Add the Dream schema (v0.3)",
+      "url": "https://github.com/The-Relational-Technology-Project/neighborhood-api/pull/2",
+      "significance": "mention"
+    },
+    "summary": "The neighborhood-api project now has a formal schema for 'Dreams,' the community aspirations that were referenced in the spec but never fully defined until now. This gives neighborhoods a shared way to record anything from a casual open-mic idea to a fully resourced goal, with built-in guidance on consent and privacy so sensitive information stays protected. Three projects are already publishing and reading dreams in this format, making it a live interoperability point for the ecosystem.",
+    "tags": [
+      "neighborhood-api",
+      "open-data",
+      "schema",
+      "community-goals",
+      "interoperability",
+      "privacy"
+    ],
+    "matches": [],
+    "contributor": {
+      "login": "joshnesbit",
+      "url": "https://github.com/joshnesbit"
+    }
+  },
+  {
+    "id": "neighborhood-api-readme-update-2026-11-30",
+    "timestamp": "2026-11-30T23:53:41+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "neighborhood-api",
+      "full_name": "The-Relational-Technology-Project/neighborhood-api",
+      "url": "https://github.com/The-Relational-Technology-Project/neighborhood-api",
+      "neighborhood": null,
+      "builder": null,
+      "description": "Creating an API for our neighborhoods"
+    },
+    "change": {
+      "type": "readme_update",
+      "title": "README updated",
+      "url": "https://github.com/The-Relational-Technology-Project/neighborhood-api/commit/f69ae79448430d1cb1ba791cc49efa38bab40eb1",
+      "significance": "highlight"
+    },
+    "summary": "The neighborhood-api project has introduced a Dream schema, a new data structure for capturing community aspirations ranging from a loose idea to a concrete threshold: how many neighbors need to sign on, by when, and how many already have. This gives community platforms a shared vocabulary for turning vague hopes into trackable commitments, which could help mutual aid tools, civic engagement apps, and local organizing platforms coordinate around collective goals. Other builders in the network can now reference this schema to make their own tools interoperable with community dreaming and threshold-based organizing.",
+    "tags": [
+      "neighborhood-api",
+      "schema",
+      "mutual-aid",
+      "civic-engagement",
+      "collective-action",
+      "open-standard"
+    ],
+    "matches": [
+      {
+        "repo": "The-Relational-Technology-Project/neighborhood-agent",
+        "builder": "Knowy: a neighborhood agent",
+        "reason": "Listed interest in: civic-engagement"
+      }
+    ],
+    "contributor": {
+      "login": "joshnesbit",
+      "url": "https://github.com/joshnesbit"
+    }
   }
 ]
