@@ -36,7 +36,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:20:20.327173+00:00",
+      "last_checked": "2026-12-05T00:17:28.255647+00:00",
       "first_seen": "2026-04-28T10:04:18.734562+00:00"
     },
     "The-Relational-Technology-Project/neighborhood-agent": {
@@ -86,7 +86,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:20:24.956708+00:00",
+      "last_checked": "2026-12-05T00:17:33.087852+00:00",
       "first_seen": "2026-11-10T00:55:29.573552+00:00"
     },
     "The-Relational-Technology-Project/neighborhood-api": {
@@ -125,7 +125,7 @@
         "_has_manifest": false
       },
       "contact": "Josh Nesbit \u2013 co-founder of Relational Tech Project, building with neighbors in the Outer Sunset in SF.\nReach me by email: josh@relationaltechproject.org",
-      "last_checked": "2026-12-04T09:20:29.880714+00:00",
+      "last_checked": "2026-12-05T00:17:38.087256+00:00",
       "first_seen": "2026-04-28T10:04:41.912278+00:00"
     },
     "The-Relational-Technology-Project/community-supplies": {
@@ -164,7 +164,7 @@
         "_has_manifest": false
       },
       "contact": "Josh Nesbit \u2013 co-founder of Relational Tech Project, building with neighbors in the Outer Sunset in SF.\nReach me by email: josh@relationaltechproject.org",
-      "last_checked": "2026-12-04T09:20:34.280545+00:00",
+      "last_checked": "2026-12-05T00:17:42.582857+00:00",
       "first_seen": "2026-04-28T10:04:29.766893+00:00"
     },
     "The-Relational-Technology-Project/sunset-wave-host-map": {
@@ -209,7 +209,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:20:38.551462+00:00",
+      "last_checked": "2026-12-05T00:17:47.024623+00:00",
       "first_seen": "2026-11-10T22:37:01.508771+00:00"
     },
     "kaddae/community-events-library": {
@@ -251,7 +251,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:20:43.237876+00:00",
+      "last_checked": "2026-12-05T00:17:51.859716+00:00",
       "first_seen": "2026-09-28T22:41:14.390833+00:00"
     },
     "The-Relational-Technology-Project/cozy-corner": {
@@ -290,7 +290,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:20:47.651246+00:00",
+      "last_checked": "2026-12-05T00:17:56.277422+00:00",
       "first_seen": "2026-04-28T10:04:37.850395+00:00"
     },
     "The-Relational-Technology-Project/neighboring-recipes": {
@@ -329,7 +329,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:20:52.069033+00:00",
+      "last_checked": "2026-12-05T00:18:00.642628+00:00",
       "first_seen": "2026-06-18T20:05:08.994046+00:00"
     },
     "benvonwong-byte/New-Sunset-App": {
@@ -373,7 +373,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:20:55.774699+00:00",
+      "last_checked": "2026-12-05T00:18:04.398782+00:00",
       "first_seen": "2026-10-10T14:01:41.594897+00:00"
     },
     "joshnesbit/sunset-delib": {
@@ -417,7 +417,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:20:59.276219+00:00",
+      "last_checked": "2026-12-05T00:18:08.183069+00:00",
       "first_seen": "2026-09-24T12:57:23.996104+00:00"
     },
     "joshnesbit/sunset-wave": {
@@ -461,7 +461,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:21:03.444570+00:00",
+      "last_checked": "2026-12-05T00:18:12.571046+00:00",
       "first_seen": "2026-09-19T12:06:12.663430+00:00"
     },
     "joshnesbit/sunset-commons-map": {
@@ -505,7 +505,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:21:07.087437+00:00",
+      "last_checked": "2026-12-05T00:18:16.243802+00:00",
       "first_seen": "2026-09-09T12:31:40.580500+00:00"
     },
     "kaddae/rar-gear-library": {
@@ -549,7 +549,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:21:10.737062+00:00",
+      "last_checked": "2026-12-05T00:18:20.008674+00:00",
       "first_seen": "2026-08-13T08:59:10.666317+00:00"
     },
     "joshnesbit/sunset-exchange": {
@@ -593,7 +593,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:21:14.474704+00:00",
+      "last_checked": "2026-12-05T00:18:23.746862+00:00",
       "first_seen": "2026-08-02T09:46:43.364879+00:00"
     },
     "The-Relational-Technology-Project/community-guaranteed-income-club": {
@@ -632,7 +632,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:21:18.746227+00:00",
+      "last_checked": "2026-12-05T00:18:28.125440+00:00",
       "first_seen": "2026-06-11T12:01:07.685911+00:00"
     },
     "antler-browser/mini-app-starter": {
@@ -671,7 +671,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:21:23.202626+00:00",
+      "last_checked": "2026-12-05T00:18:32.457649+00:00",
       "first_seen": "2026-06-12T11:33:34.166027+00:00"
     },
     "antler-browser/local-first-auth": {
@@ -722,7 +722,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:21:27.110572+00:00",
+      "last_checked": "2026-12-05T00:18:35.878777+00:00",
       "first_seen": "2026-04-28T10:04:57.532202+00:00"
     },
     "antler-browser/local-first-auth-simulator": {
@@ -761,7 +761,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:21:31.511136+00:00",
+      "last_checked": "2026-12-05T00:18:40.298050+00:00",
       "first_seen": "2026-04-28T10:04:54.416349+00:00"
     },
     "The-Relational-Technology-Project/sunsetpeople": {
@@ -800,7 +800,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:21:36.030016+00:00",
+      "last_checked": "2026-12-05T00:18:44.625117+00:00",
       "first_seen": "2026-04-28T10:04:46.244280+00:00"
     },
     "The-Relational-Technology-Project/buildirl": {
@@ -839,7 +839,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:21:40.969798+00:00",
+      "last_checked": "2026-12-05T00:18:49.548682+00:00",
       "first_seen": "2026-06-10T11:28:40.119555+00:00"
     },
     "The-Relational-Technology-Project/sunset-walking-guide": {
@@ -878,7 +878,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:21:45.553769+00:00",
+      "last_checked": "2026-12-05T00:18:53.877646+00:00",
       "first_seen": "2026-04-28T10:04:50.340563+00:00"
     },
     "The-Relational-Technology-Project/tiny-times": {
@@ -917,7 +917,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-04T09:21:50.264182+00:00",
+      "last_checked": "2026-12-05T00:18:58.330323+00:00",
       "first_seen": "2026-04-28T10:04:33.853920+00:00"
     }
   }
