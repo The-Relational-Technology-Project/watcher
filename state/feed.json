@@ -3600,5 +3600,83 @@
       "login": "claude",
       "url": "https://github.com/claude"
     }
+  },
+  {
+    "id": "outer-sunset-today-commit-4837bb11",
+    "timestamp": "2026-12-06T17:24:52+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "outer-sunset-today",
+      "full_name": "The-Relational-Technology-Project/outer-sunset-today",
+      "url": "https://github.com/The-Relational-Technology-Project/outer-sunset-today",
+      "neighborhood": null,
+      "builder": null,
+      "description": "Outer Sunset Today is our community calendar "
+    },
+    "change": {
+      "type": "commit",
+      "title": "Make the events pipeline solid: keys on write endpoints, rolling 3-week import, checked AI output, b",
+      "url": "https://github.com/The-Relational-Technology-Project/outer-sunset-today/commit/4837bb1133845c2c87836840a10ae7a260f4607b",
+      "significance": "mention"
+    },
+    "summary": "Outer Sunset Today overhauled its events pipeline to make importing more reliable, more secure, and easier to use: write endpoints are now protected, the import window stretches three weeks out and can run daily, and AI-parsed event details are validated before they go live. These fixes mean fewer missed or duplicated events, more accurate times (including a timezone bug that was shifting flyer-scanned events by up to 8 hours), and smarter venue matching that understands different names for the same place. Admins can now also add events by pasting text, a link, or a photo of a flyer directly from the admin page, lowering the barrier for keeping the calendar current.",
+    "tags": [
+      "community-calendar",
+      "event-aggregation",
+      "ai-assisted-import",
+      "admin-tools",
+      "security",
+      "deduplication"
+    ],
+    "matches": [
+      {
+        "repo": "The-Relational-Technology-Project/neighborhood-agent",
+        "builder": "Knowy: a neighborhood agent",
+        "reason": "Listed interest in: community-calendar"
+      }
+    ],
+    "contributor": {
+      "login": "claude",
+      "url": "https://github.com/claude"
+    }
+  },
+  {
+    "id": "outer-sunset-today-readme-update-2026-12-06",
+    "timestamp": "2026-12-06T17:24:52+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "outer-sunset-today",
+      "full_name": "The-Relational-Technology-Project/outer-sunset-today",
+      "url": "https://github.com/The-Relational-Technology-Project/outer-sunset-today",
+      "neighborhood": null,
+      "builder": null,
+      "description": "Outer Sunset Today is our community calendar "
+    },
+    "change": {
+      "type": "readme_update",
+      "title": "README updated",
+      "url": "https://github.com/The-Relational-Technology-Project/outer-sunset-today/commit/4837bb1133845c2c87836840a10ae7a260f4607b",
+      "significance": "mention"
+    },
+    "summary": "Outer Sunset Today overhauled its events pipeline to make importing more reliable, secure, and accurate: write endpoints are now protected, the import window stretches three weeks out, duplicate venues are matched more intelligently, and a new Quick Add feature lets admins paste text, a link, or a flyer photo to publish events in a few steps. A timezone bug that was shifting flyer-scanned event times by 7 to 8 hours has also been fixed, which means community members see accurate start times. Builders working on community calendars may find the approaches here useful, especially the AI output validation that drops bad dates rather than guessing and the venue-matching logic that handles inconsistent location names.",
+    "tags": [
+      "community-calendar",
+      "event-aggregation",
+      "ai-integration",
+      "event-import",
+      "admin-tools",
+      "security"
+    ],
+    "matches": [
+      {
+        "repo": "The-Relational-Technology-Project/neighborhood-agent",
+        "builder": "Knowy: a neighborhood agent",
+        "reason": "Listed interest in: community-calendar"
+      }
+    ],
+    "contributor": {
+      "login": "claude",
+      "url": "https://github.com/claude"
+    }
   }
 ]
