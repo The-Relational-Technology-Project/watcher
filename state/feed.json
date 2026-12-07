@@ -3678,5 +3678,43 @@
       "login": "claude",
       "url": "https://github.com/claude"
     }
+  },
+  {
+    "id": "outer-sunset-today-commit-8182748f",
+    "timestamp": "2026-12-07T04:54:11+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "outer-sunset-today",
+      "full_name": "The-Relational-Technology-Project/outer-sunset-today",
+      "url": "https://github.com/The-Relational-Technology-Project/outer-sunset-today",
+      "neighborhood": null,
+      "builder": null,
+      "description": "Outer Sunset Today is our community calendar "
+    },
+    "change": {
+      "type": "commit",
+      "title": "Sunset Board categories: match whole words and ignore venue names, so a film festival at a music hal",
+      "url": "https://github.com/The-Relational-Technology-Project/outer-sunset-today/commit/8182748f15fc83cc209b6a0a40a9fa0d47d64159",
+      "significance": "mention"
+    },
+    "summary": "Outer Sunset Today improved how events get sorted into categories, so the system now matches whole words and ignores venue names when deciding what kind of event something is. This means a film festival happening inside a music hall won't get mislabeled as a live music event, keeping the calendar accurate for neighbors browsing by interest. Builders working on event categorization will recognize this tradeoff between venue context and event identity as a common challenge worth solving carefully.",
+    "tags": [
+      "community-calendar",
+      "event-categorization",
+      "event-aggregation",
+      "content-filtering",
+      "neighborhood-tools"
+    ],
+    "matches": [
+      {
+        "repo": "The-Relational-Technology-Project/neighborhood-agent",
+        "builder": "Knowy: a neighborhood agent",
+        "reason": "Listed interest in: community-calendar"
+      }
+    ],
+    "contributor": {
+      "login": "claude",
+      "url": "https://github.com/claude"
+    }
   }
 ]
