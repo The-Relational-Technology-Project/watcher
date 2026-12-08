@@ -1,5 +1,50 @@
 {
   "repos": {
+    "The-Relational-Technology-Project/sunset-wave-host-map": {
+      "full_name": "The-Relational-Technology-Project/sunset-wave-host-map",
+      "url": "https://github.com/The-Relational-Technology-Project/sunset-wave-host-map",
+      "description": "",
+      "manifest": {
+        "version": 2,
+        "project": {
+          "name": "The Sunset Wave",
+          "description": "A host map for a day of neighbor gatherings: 400 blocks, one afternoon, hosted by the neighbors.",
+          "neighborhood": "The Sunset, San Francisco",
+          "builder": "Sunset Social Club"
+        },
+        "tags": [
+          "gatherings",
+          "block-parties",
+          "mapping",
+          "microgrants",
+          "host-network"
+        ],
+        "lineage": {},
+        "watch": {
+          "branches": [
+            "main",
+            "master"
+          ],
+          "signals": [
+            "releases",
+            "prs",
+            "commits"
+          ],
+          "threshold": "minor"
+        },
+        "preferences": {
+          "summarize_commits": true,
+          "summarize_readme": true,
+          "public_link": true,
+          "name_contributors": false
+        },
+        "interests": [],
+        "_has_manifest": true
+      },
+      "contact": null,
+      "last_checked": "2026-12-08T19:51:22.387088+00:00",
+      "first_seen": "2026-11-10T22:37:01.508771+00:00"
+    },
     "The-Relational-Technology-Project/outer-sunset-today": {
       "full_name": "The-Relational-Technology-Project/outer-sunset-today",
       "url": "https://github.com/The-Relational-Technology-Project/outer-sunset-today",
@@ -36,7 +81,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:05:22.295481+00:00",
+      "last_checked": "2026-12-08T19:51:26.874454+00:00",
       "first_seen": "2026-04-28T10:04:18.734562+00:00"
     },
     "The-Relational-Technology-Project/neighborhood-agent": {
@@ -86,7 +131,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:05:27.002988+00:00",
+      "last_checked": "2026-12-08T19:51:31.464382+00:00",
       "first_seen": "2026-11-10T00:55:29.573552+00:00"
     },
     "The-Relational-Technology-Project/neighborhood-api": {
@@ -125,7 +170,7 @@
         "_has_manifest": false
       },
       "contact": "Josh Nesbit \u2013 co-founder of Relational Tech Project, building with neighbors in the Outer Sunset in SF.\nReach me by email: josh@relationaltechproject.org",
-      "last_checked": "2026-12-07T21:05:31.853715+00:00",
+      "last_checked": "2026-12-08T19:51:36.423988+00:00",
       "first_seen": "2026-04-28T10:04:41.912278+00:00"
     },
     "The-Relational-Technology-Project/community-supplies": {
@@ -164,53 +209,8 @@
         "_has_manifest": false
       },
       "contact": "Josh Nesbit \u2013 co-founder of Relational Tech Project, building with neighbors in the Outer Sunset in SF.\nReach me by email: josh@relationaltechproject.org",
-      "last_checked": "2026-12-07T21:05:36.296220+00:00",
+      "last_checked": "2026-12-08T19:51:40.685414+00:00",
       "first_seen": "2026-04-28T10:04:29.766893+00:00"
-    },
-    "The-Relational-Technology-Project/sunset-wave-host-map": {
-      "full_name": "The-Relational-Technology-Project/sunset-wave-host-map",
-      "url": "https://github.com/The-Relational-Technology-Project/sunset-wave-host-map",
-      "description": "",
-      "manifest": {
-        "version": 2,
-        "project": {
-          "name": "The Sunset Wave",
-          "description": "A host map for a day of neighbor gatherings: 400 blocks, one afternoon, hosted by the neighbors.",
-          "neighborhood": "The Sunset, San Francisco",
-          "builder": "Sunset Social Club"
-        },
-        "tags": [
-          "gatherings",
-          "block-parties",
-          "mapping",
-          "microgrants",
-          "host-network"
-        ],
-        "lineage": {},
-        "watch": {
-          "branches": [
-            "main",
-            "master"
-          ],
-          "signals": [
-            "releases",
-            "prs",
-            "commits"
-          ],
-          "threshold": "minor"
-        },
-        "preferences": {
-          "summarize_commits": true,
-          "summarize_readme": true,
-          "public_link": true,
-          "name_contributors": false
-        },
-        "interests": [],
-        "_has_manifest": true
-      },
-      "contact": null,
-      "last_checked": "2026-12-07T21:05:40.716135+00:00",
-      "first_seen": "2026-11-10T22:37:01.508771+00:00"
     },
     "kaddae/community-events-library": {
       "full_name": "kaddae/community-events-library",
@@ -251,7 +251,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:05:45.393779+00:00",
+      "last_checked": "2026-12-08T19:51:45.270644+00:00",
       "first_seen": "2026-09-28T22:41:14.390833+00:00"
     },
     "The-Relational-Technology-Project/cozy-corner": {
@@ -290,7 +290,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:05:49.725348+00:00",
+      "last_checked": "2026-12-08T19:51:49.638143+00:00",
       "first_seen": "2026-04-28T10:04:37.850395+00:00"
     },
     "The-Relational-Technology-Project/neighboring-recipes": {
@@ -329,7 +329,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:05:54.011521+00:00",
+      "last_checked": "2026-12-08T19:51:54.038644+00:00",
       "first_seen": "2026-06-18T20:05:08.994046+00:00"
     },
     "benvonwong-byte/New-Sunset-App": {
@@ -373,7 +373,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:05:57.807102+00:00",
+      "last_checked": "2026-12-08T19:51:57.706722+00:00",
       "first_seen": "2026-10-10T14:01:41.594897+00:00"
     },
     "joshnesbit/sunset-delib": {
@@ -417,7 +417,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:06:01.454228+00:00",
+      "last_checked": "2026-12-08T19:52:01.379364+00:00",
       "first_seen": "2026-09-24T12:57:23.996104+00:00"
     },
     "joshnesbit/sunset-wave": {
@@ -461,7 +461,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:06:05.589700+00:00",
+      "last_checked": "2026-12-08T19:52:05.436538+00:00",
       "first_seen": "2026-09-19T12:06:12.663430+00:00"
     },
     "joshnesbit/sunset-commons-map": {
@@ -505,7 +505,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:06:09.225002+00:00",
+      "last_checked": "2026-12-08T19:52:09.008027+00:00",
       "first_seen": "2026-09-09T12:31:40.580500+00:00"
     },
     "kaddae/rar-gear-library": {
@@ -549,7 +549,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:06:12.822687+00:00",
+      "last_checked": "2026-12-08T19:52:12.681674+00:00",
       "first_seen": "2026-08-13T08:59:10.666317+00:00"
     },
     "joshnesbit/sunset-exchange": {
@@ -593,7 +593,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:06:16.412961+00:00",
+      "last_checked": "2026-12-08T19:52:16.266472+00:00",
       "first_seen": "2026-08-02T09:46:43.364879+00:00"
     },
     "The-Relational-Technology-Project/community-guaranteed-income-club": {
@@ -632,7 +632,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:06:20.690018+00:00",
+      "last_checked": "2026-12-08T19:52:20.673330+00:00",
       "first_seen": "2026-06-11T12:01:07.685911+00:00"
     },
     "antler-browser/mini-app-starter": {
@@ -671,7 +671,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:06:25.060221+00:00",
+      "last_checked": "2026-12-08T19:52:25.077373+00:00",
       "first_seen": "2026-06-12T11:33:34.166027+00:00"
     },
     "antler-browser/local-first-auth": {
@@ -722,7 +722,7 @@
         "_has_manifest": true
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:06:28.580412+00:00",
+      "last_checked": "2026-12-08T19:52:28.522587+00:00",
       "first_seen": "2026-04-28T10:04:57.532202+00:00"
     },
     "antler-browser/local-first-auth-simulator": {
@@ -761,7 +761,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:06:32.922736+00:00",
+      "last_checked": "2026-12-08T19:52:32.960561+00:00",
       "first_seen": "2026-04-28T10:04:54.416349+00:00"
     },
     "The-Relational-Technology-Project/sunsetpeople": {
@@ -800,7 +800,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:06:37.103383+00:00",
+      "last_checked": "2026-12-08T19:52:37.287051+00:00",
       "first_seen": "2026-04-28T10:04:46.244280+00:00"
     },
     "The-Relational-Technology-Project/buildirl": {
@@ -839,7 +839,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:06:41.883101+00:00",
+      "last_checked": "2026-12-08T19:52:42.259503+00:00",
       "first_seen": "2026-06-10T11:28:40.119555+00:00"
     },
     "The-Relational-Technology-Project/sunset-walking-guide": {
@@ -878,7 +878,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:06:46.110971+00:00",
+      "last_checked": "2026-12-08T19:52:46.494402+00:00",
       "first_seen": "2026-04-28T10:04:50.340563+00:00"
     },
     "The-Relational-Technology-Project/tiny-times": {
@@ -917,7 +917,7 @@
         "_has_manifest": false
       },
       "contact": null,
-      "last_checked": "2026-12-07T21:06:50.668960+00:00",
+      "last_checked": "2026-12-08T19:52:50.899307+00:00",
       "first_seen": "2026-04-28T10:04:33.853920+00:00"
     }
   }

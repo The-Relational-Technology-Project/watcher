@@ -3716,5 +3716,39 @@
       "login": "claude",
       "url": "https://github.com/claude"
     }
+  },
+  {
+    "id": "the-sunset-wave-commit-group-93c436df",
+    "timestamp": "2026-12-08T06:43:54+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "The Sunset Wave",
+      "full_name": "The-Relational-Technology-Project/sunset-wave-host-map",
+      "url": "https://github.com/The-Relational-Technology-Project/sunset-wave-host-map",
+      "neighborhood": "The Sunset, San Francisco",
+      "builder": "Sunset Social Club",
+      "description": "A host map for a day of neighbor gatherings: 400 blocks, one afternoon, hosted by the neighbors."
+    },
+    "change": {
+      "type": "commit_group",
+      "title": "5 commits by lovable-dev[bot]",
+      "url": "https://github.com/The-Relational-Technology-Project/sunset-wave-host-map/commit/86487dca90bc486571f470625a6fe9f39dab43c4",
+      "significance": "mention"
+    },
+    "summary": "The Sunset Wave added two new entry points for neighbors who want to get involved: one for hosts who need help and one for partners who want to participate. The contact page was also simplified and made more welcoming, so the invitation to reach out feels clearer and less intimidating. These changes make it easier for new people to find their way into the network, whether they're hosting a block gathering for the first time or joining as an organizational partner.",
+    "tags": [
+      "host-network",
+      "onboarding",
+      "partner-outreach",
+      "gatherings",
+      "community-forms"
+    ],
+    "matches": [
+      {
+        "repo": "antler-browser/local-first-auth",
+        "builder": "Local First Auth",
+        "reason": "Listed interest in: onboarding"
+      }
+    ]
   }
 ]
