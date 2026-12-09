@@ -1,5 +1,38 @@
 [
   {
+    "id": "outer-sunset-today-commit-group-17aca719",
+    "timestamp": "2026-12-08T20:15:34+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "outer-sunset-today",
+      "full_name": "The-Relational-Technology-Project/outer-sunset-today",
+      "url": "https://github.com/The-Relational-Technology-Project/outer-sunset-today",
+      "neighborhood": null,
+      "builder": null,
+      "description": "Outer Sunset Today is our community calendar "
+    },
+    "change": {
+      "type": "commit_group",
+      "title": "2 commits by lovable-dev[bot]",
+      "url": "https://github.com/The-Relational-Technology-Project/outer-sunset-today/commit/e3e28eac81ebe29ab2e98075a20001255fb718c4",
+      "significance": "mention"
+    },
+    "summary": "Outer Sunset Today updated its news curation to use Claude Sonnet 5.5, moving on from the now-retired Sonnet 4.5 model. This keeps the calendar's automated content work running smoothly without any disruption to neighbors who rely on it for local information.",
+    "tags": [
+      "community-calendar",
+      "ai-curation",
+      "news-aggregation",
+      "automation"
+    ],
+    "matches": [
+      {
+        "repo": "The-Relational-Technology-Project/neighborhood-agent",
+        "builder": "Knowy: a neighborhood agent",
+        "reason": "Listed interest in: community-calendar"
+      }
+    ]
+  },
+  {
     "id": "the-sunset-wave-commit-group-93c436df",
     "timestamp": "2026-12-08T06:43:54+00:00",
     "entry_type": "change",
