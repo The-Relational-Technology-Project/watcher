@@ -1,5 +1,33 @@
 [
   {
+    "id": "the-sunset-wave-commit-56896336",
+    "timestamp": "2026-12-10T07:05:45+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "The Sunset Wave",
+      "full_name": "The-Relational-Technology-Project/sunset-wave-host-map",
+      "url": "https://github.com/The-Relational-Technology-Project/sunset-wave-host-map",
+      "neighborhood": "The Sunset, San Francisco",
+      "builder": "Sunset Social Club",
+      "description": "A host map for a day of neighbor gatherings: 400 blocks, one afternoon, hosted by the neighbors."
+    },
+    "change": {
+      "type": "commit",
+      "title": "Add specific contribution choices and contact preferences to Help form\n\nCo-authored-by: joshnesbit <",
+      "url": "https://github.com/The-Relational-Technology-Project/sunset-wave-host-map/commit/5689633666899f95ac56f4f023d072b03c47ef85",
+      "significance": "mention"
+    },
+    "summary": "The Sunset Wave's volunteer sign-up form now lets neighbors choose specific ways they want to help and how they'd like to be contacted. This makes it easier to match willing hands with the right roles, and reduces back-and-forth for the organizers coordinating hundreds of block gatherings. Other projects running volunteer or host networks may find this pattern useful for their own onboarding flows.",
+    "tags": [
+      "volunteer-coordination",
+      "host-network",
+      "forms",
+      "gatherings",
+      "community-onboarding"
+    ],
+    "matches": []
+  },
+  {
     "id": "outer-sunset-today-commit-group-17aca719",
     "timestamp": "2026-12-08T20:15:34+00:00",
     "entry_type": "change",
