@@ -21,6 +21,10 @@ Add the topic `relational-tech` to your GitHub repository. That's it.
 
 For richer participation, add a [`.reltech.yml`](reltech-manifest-spec.md) file to your repo root. This lets you describe your project, set privacy preferences, and declare interests.
 
+To be reachable by other builders, add a `connect:` block to that file with a `reach` (an email or a link). That block is the only thing that lists a person as contactable. The project directory is also published as data at [`projects.json`](https://updates.relationaltechproject.org/projects.json).
+
+Tests: `python -m unittest discover tests`
+
 ## Setup (for maintainers)
 
 ### Requirements

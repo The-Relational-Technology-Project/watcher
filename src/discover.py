@@ -10,6 +10,7 @@ import re
 import yaml
 from github import Github, GithubException
 from .config import GITHUB_TOKEN, GITHUB_TOPIC, DEFAULT_MANIFEST, REPOS_STATE_FILE
+from .connect import parse_connect, parse_place
 
 logger = logging.getLogger(__name__)
 
@@ -48,6 +49,11 @@ def fetch_manifest(repo) -> dict:
             for key in ["tags", "interests"]:
                 if key in parsed and isinstance(parsed[key], list):
                     manifest[key] = parsed[key]
+            # Spec v3: the builder's own opt-in to be reachable, and the
+            # project's place. Both are validated; a malformed block is
+            # treated as absent, never guessed at.
+            manifest["connect"] = parse_connect(parsed.get("connect"))
+            manifest["place"] = parse_place(parsed.get("place"))
             if "version" in parsed:
                 manifest["version"] = parsed["version"]
             manifest["_has_manifest"] = True

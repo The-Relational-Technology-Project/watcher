@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-15T22:53:44.964066+00:00",
+  "about": "Projects in the relational tech network (public repos with the relational-tech topic). `connect` is present only where the builder added a connect: block to .reltech.yml asking to be reachable by other builders. Reach people the way they asked, for the reason they gave; do not harvest.",
+  "projects": [
+    {
+      "name": "buildirl",
+      "full_name": "The-Relational-Technology-Project/buildirl",
+      "url": "https://github.com/The-Relational-Technology-Project/buildirl",
+      "description": "Club management platform for local community builders \u2014 created by the BuildIRL team, stewarded by the Relational Tech Project"
+    },
+    {
+      "name": "community-guaranteed-income-club",
+      "full_name": "The-Relational-Technology-Project/community-guaranteed-income-club",
+      "url": "https://github.com/The-Relational-Technology-Project/community-guaranteed-income-club",
+      "description": "Open-source web app for the Community Guaranteed Income Club \u2014 neighbors funding neighbors. Stewarded by the Relational Tech Project."
+    },
+    {
+      "name": "community-supplies",
+      "full_name": "The-Relational-Technology-Project/community-supplies",
+      "url": "https://github.com/The-Relational-Technology-Project/community-supplies",
+      "description": "Supplies sharing site for the Sunset and Richmond community"
+    },
+    {
+      "name": "cozy-corner",
+      "full_name": "The-Relational-Technology-Project/cozy-corner",
+      "url": "https://github.com/The-Relational-Technology-Project/cozy-corner",
+      "description": "Neighbor hub for 48th Ave in the Outer Sunset"
+    },
+    {
+      "name": "Knowy: a neighborhood agent",
+      "full_name": "The-Relational-Technology-Project/neighborhood-agent",
+      "url": "https://github.com/The-Relational-Technology-Project/neighborhood-agent",
+      "description": "An AI agent that acts on behalf of a place, not a person. Neighbors ask it anything, it answers from public neighborhood notes with sources, and every change it drafts waits for a steward. The code takes a place's notes as config, so any place can run its own: a house, a block, a co-op, a neighborhood.",
+      "neighborhood": "Outer Sunset, San Francisco",
+      "builder": "Relational Technology Project with Outer Sunset neighbors",
+      "tags": [
+        "neighborhood-agent",
+        "neighborhood-info",
+        "civic-engagement",
+        "resource-directory",
+        "stewardship",
+        "place-based-ai"
+      ],
+      "interests": [
+        "neighborhood-info",
+        "resource-directory",
+        "community-calendar",
+        "civic-engagement"
+      ]
+    },
+    {
+      "name": "Local First Auth",
+      "full_name": "antler-browser/local-first-auth",
+      "url": "https://github.com/antler-browser/local-first-auth",
+      "description": "Simple client-side auth for web apps using decentralized identity (DID) \u2014 no servers, no passwords, no third-party auth providers",
+      "builder": "Daniel Mathews",
+      "tags": [
+        "local-first-auth",
+        "client-side-auth",
+        "authentication",
+        "decentralized-identity",
+        "privacy",
+        "onboarding"
+      ],
+      "interests": [
+        "local-first-auth",
+        "client-side-auth",
+        "decentralized-identity",
+        "authentxication",
+        "onboarding"
+      ]
+    },
+    {
+      "name": "local-first-auth-simulator",
+      "full_name": "antler-browser/local-first-auth-simulator",
+      "url": "https://github.com/antler-browser/local-first-auth-simulator",
+      "description": "Development tool for testing Local First Auth mini-apps. Injects window.localFirstAuth into a regular browser to help you test Local First Auth host apps while in development environments."
+    },
+    {
+      "name": "mini-app-starter",
+      "full_name": "antler-browser/mini-app-starter",
+      "url": "https://github.com/antler-browser/mini-app-starter",
+      "description": "Lovable but for small mini apps for you and your friends."
+    },
+    {
+      "name": "neighborhood-api",
+      "full_name": "The-Relational-Technology-Project/neighborhood-api",
+      "url": "https://github.com/The-Relational-Technology-Project/neighborhood-api",
+      "description": "Creating an API for our neighborhoods"
+    },
+    {
+      "name": "neighboring-recipes",
+      "full_name": "The-Relational-Technology-Project/neighboring-recipes",
+      "url": "https://github.com/The-Relational-Technology-Project/neighboring-recipes",
+      "description": "A forkable cookbook of practices for strengthening the social fabric of a neighborhood. CC BY-SA 4.0."
+    },
+    {
+      "name": "New Haven Community Events Lending Library",
+      "full_name": "kaddae/community-events-library",
+      "url": "https://github.com/kaddae/community-events-library",
+      "description": "A lending library for community event supplies \u2014 chairs, PA, tents, lights \u2014 stewarded by Civic Works and GROUP PROJECT in New Haven.",
+      "neighborhood": "New Haven",
+      "builder": "Kai Addae",
+      "lineage": {
+        "remixed_from": "Local Supplies Sharing",
+        "remixed_from_url": "https://studio.relationaltechproject.org/library?item=dcb4d804-a256-4402-b785-00dabbf9635c"
+      }
+    },
+    {
+      "name": "New-Sunset-App",
+      "full_name": "benvonwong-byte/New-Sunset-App",
+      "url": "https://github.com/benvonwong-byte/New-Sunset-App",
+      "description": "Built with Relational Builder",
+      "tags": [
+        "community-tool"
+      ],
+      "lineage": {
+        "studio": "rt",
+        "studio_name": "Relational Tech Studio",
+        "note": "Built within Relational Tech Studio, with Relational Builder."
+      }
+    },
+    {
+      "name": "outer-sunset-today",
+      "full_name": "The-Relational-Technology-Project/outer-sunset-today",
+      "url": "https://github.com/The-Relational-Technology-Project/outer-sunset-today",
+      "description": "Outer Sunset Today is our community calendar "
+    },
+    {
+      "name": "rar-gear-library",
+      "full_name": "kaddae/rar-gear-library",
+      "url": "https://github.com/kaddae/rar-gear-library",
+      "description": "Built with Relational Builder",
+      "tags": [
+        "community-tool"
+      ],
+      "lineage": {
+        "studio": "rt",
+        "studio_name": "Relational Tech Studio",
+        "note": "Built within Relational Tech Studio, with Relational Builder."
+      }
+    },
+    {
+      "name": "sunset-commons-map",
+      "full_name": "joshnesbit/sunset-commons-map",
+      "url": "https://github.com/joshnesbit/sunset-commons-map",
+      "description": "Built with Relational Builder",
+      "tags": [
+        "community-tool"
+      ],
+      "lineage": {
+        "studio": "responsive-cities",
+        "studio_name": "Responsive Cities Studio",
+        "note": "Built within Responsive Cities Studio, with Relational Builder."
+      }
+    },
+    {
+      "name": "sunset-delib",
+      "full_name": "joshnesbit/sunset-delib",
+      "url": "https://github.com/joshnesbit/sunset-delib",
+      "description": "Built with Relational Builder",
+      "tags": [
+        "community-tool"
+      ],
+      "lineage": {
+        "studio": "rt",
+        "studio_name": "Relational Tech Studio",
+        "note": "Built within Relational Tech Studio, with Relational Builder."
+      }
+    },
+    {
+      "name": "sunset-exchange",
+      "full_name": "joshnesbit/sunset-exchange",
+      "url": "https://github.com/joshnesbit/sunset-exchange",
+      "description": "Built with Relational Builder",
+      "tags": [
+        "community-tool"
+      ],
+      "lineage": {
+        "studio": "rt",
+        "studio_name": "Relational Tech Studio",
+        "note": "Built within Relational Tech Studio, with Relational Builder."
+      }
+    },
+    {
+      "name": "sunset-walking-guide",
+      "full_name": "The-Relational-Technology-Project/sunset-walking-guide",
+      "url": "https://github.com/The-Relational-Technology-Project/sunset-walking-guide",
+      "description": ""
+    },
+    {
+      "name": "sunset-wave",
+      "full_name": "joshnesbit/sunset-wave",
+      "url": "https://github.com/joshnesbit/sunset-wave",
+      "description": "Built with Relational Builder",
+      "tags": [
+        "community-tool"
+      ],
+      "lineage": {
+        "studio": "rt",
+        "studio_name": "Relational Tech Studio",
+        "note": "Began as a spoken conversation, distilled by Dream Recorder on 2026-09-14, built with Relational Builder."
+      }
+    },
+    {
+      "name": "sunsetpeople",
+      "full_name": "The-Relational-Technology-Project/sunsetpeople",
+      "url": "https://github.com/The-Relational-Technology-Project/sunsetpeople",
+      "description": "Guide for finding community in the Sunset"
+    },
+    {
+      "name": "The Sunset Wave",
+      "full_name": "The-Relational-Technology-Project/sunset-wave-host-map",
+      "url": "https://github.com/The-Relational-Technology-Project/sunset-wave-host-map",
+      "description": "A host map for a day of neighbor gatherings: 400 blocks, one afternoon, hosted by the neighbors.",
+      "neighborhood": "The Sunset, San Francisco",
+      "builder": "Sunset Social Club",
+      "tags": [
+        "gatherings",
+        "block-parties",
+        "mapping",
+        "microgrants",
+        "host-network"
+      ]
+    },
+    {
+      "name": "tiny-times",
+      "full_name": "The-Relational-Technology-Project/tiny-times",
+      "url": "https://github.com/The-Relational-Technology-Project/tiny-times",
+      "description": ""
+    }
+  ]
+}

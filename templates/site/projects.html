@@ -38,6 +38,15 @@
     {% if project.lineage.note %}
     <div class="entry-contact">{{ project.lineage.note }}</div>
     {% endif %}
+    {% if project.connect %}
+    <div class="entry-contact">
+        <strong>Open to hearing from other builders:</strong>
+        {% if project.connect.name %}{{ project.connect.name }}, {% endif %}
+        {%- if project.connect.reach_kind == 'email' %}<a href="mailto:{{ project.connect.reach }}">{{ project.connect.reach }}</a>
+        {%- else %}<a href="{{ project.connect.reach }}" rel="nofollow noopener">{{ project.connect.reach }}</a>{% endif %}
+        {%- if project.connect.about %}<br>{{ project.connect.about }}{% endif %}
+    </div>
+    {% endif %}
     {% if project.contact %}
     <div class="entry-contact">
         {{ project.contact }}

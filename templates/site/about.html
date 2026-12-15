@@ -96,6 +96,26 @@ Reach me on Signal or email: sarah@example.org</pre>
         your manifest says otherwise).
     </p>
 
+    <h2>Being reachable by other builders</h2>
+    <p>
+        The network never presents you as someone to contact unless you ask it to.
+        To ask, add a <code>connect</code> block to your <code>.reltech.yml</code>:
+    </p>
+    <pre>
+connect:
+  reach: "you@example.org"   # an email or a link; it will be public
+  name: "Your first name"
+  about: "What you're glad to hear about"
+    </pre>
+    <p>
+        Your entry on the <a href="projects.html">projects page</a> then says you are open
+        to hearing from other builders, and the same list is published as data at
+        <a href="projects.json">projects.json</a> so a builder's AI tool can answer
+        "who else is building this?". Nothing is sent to you by the network and nothing
+        relays messages: people write to you directly. Delete the block and the next
+        scan removes the listing.
+    </p>
+
     <h2>Opting out</h2>
     <p>
         Remove the <code>relational-tech</code> topic from your repo. The watcher's

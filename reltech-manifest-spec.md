@@ -1,6 +1,6 @@
 # .reltech.yml Specification
 
-**Version:** 2
+**Version:** 3
 
 A `.reltech.yml` file is an optional manifest that a repository can include at its root to participate more richly in the Relational Tech Network. Any public repo with the `relational-tech` GitHub topic is part of the network; the manifest lets you control how your project appears and what you hear about.
 
@@ -45,13 +45,19 @@ interests:
   - event-aggregation
   - accessibility
   - translation
+
+connect:
+  reach: "maria@sunsetcommons.org"
+  name: "Maria"
+  about: "Happy to talk about translation flows and working with a senior center."
+  open_to: ["questions", "remixes", "visits"]
 ```
 
 ## Fields
 
 ### `version` (required)
 
-Integer. Currently `2`. Allows future spec changes without breaking existing manifests. Version 1 manifests (everything except `lineage`) remain fully supported — `lineage` is the only v2 addition.
+Integer. Currently `3`. Allows future spec changes without breaking existing manifests. Version 1 and 2 manifests remain fully supported: `lineage` was the v2 addition, `connect` and `place` are the v3 additions, and all three are optional.
 
 ### `project`
 
@@ -114,6 +120,37 @@ Privacy and display preferences. All default to conservative values.
 List of strings. Tags describing what you want to hear about from other projects. When another project ships a change that matches your interests, it will be flagged as a potential connection.
 
 Use the same tag vocabulary as the `tags` field.
+
+### `connect`
+
+How other builders can reach you. **This block is the opt-in.** Without it, the network never presents you as someone to contact: the watcher does not take a contact from commits, profiles, or `preferences.contact` for this purpose.
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `reach` | string, required | An email address or an `http(s)` URL (a contact form, a profile, a group chat invite). A block without a usable `reach` is ignored whole. |
+| `name` | string | Who they will be writing to. A first name or a group is fine. |
+| `about` | string | What you are glad to hear about, in a sentence. It tells people why to write, and why not to. |
+| `open_to` | list of strings | Short words for the kinds of contact you welcome, e.g. `questions`, `remixes`, `collaborating`, `visits`. |
+
+What happens with it:
+
+- Your project page on updates.relationaltechproject.org shows "Open to hearing from other builders" with your `reach`.
+- The directory at `https://updates.relationaltechproject.org/projects.json` carries the block, so tools can answer "who else is building this, or near here?". The Relational Tech MCP server reads it for exactly that.
+- Nothing is sent to you by the network, and nothing relays messages. Someone who finds you writes to you directly, the way you asked.
+
+This file is in a public repo, so whatever you put in `reach` is public. Use an address or a link you are happy to see on a web page. To stop being listed, delete the block: the next scan (twice a day) removes it everywhere.
+
+### `place`
+
+Where the project lives, for a public map of place-based software. Relational Builder writes this block when a builder chooses to list a project on the map.
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `label` | string | The place's name, e.g. "Outer Sunset, San Francisco" |
+| `lat`, `lng` | numbers | A point for the place. Round it to the neighborhood; never a home address. |
+| `precision` | string | How exact the point is meant to be (`neighborhood`, `city`, ...) |
+
+The watcher keeps the label and the point (rounded to four decimals) and carries them in `projects.json`. Other keys in the block, such as a catchment, are read from the repo's own `place.json` by tools that draw maps.
 
 ## Joining the Network
 

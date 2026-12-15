@@ -45,6 +45,10 @@ DEFAULT_MANIFEST = {
         "name_contributors": False,
     },
     "interests": [],
+    # Spec v3: `connect` is the builder's opt-in to be reachable by other
+    # builders; `place` is where the project lives. Absent unless declared.
+    "connect": None,
+    "place": None,
 }
 
 # Bot accounts to skip (case-insensitive)

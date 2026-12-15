@@ -7,6 +7,7 @@ import logging
 import os
 from datetime import datetime, timezone
 from .config import FEED_FILE, SITE_DIR, TEMPLATES_DIR
+from .connect import build_directory
 
 logger = logging.getLogger(__name__)
 
@@ -166,6 +167,8 @@ def generate_site(feed: list[dict], repos: dict):
             "has_manifest": manifest.get("_has_manifest", False),
             "contact": info.get("contact"),
             "lineage": manifest.get("lineage") or {},
+            "connect": manifest.get("connect"),
+            "place": manifest.get("place"),
         })
     # Look up welcome summaries from the feed for richer project descriptions
     welcome_summaries = {}
@@ -213,6 +216,12 @@ def generate_site(feed: list[dict], repos: dict):
     feed_site_path = os.path.join(SITE_DIR, "feed.json")
     with open(feed_site_path, "w") as f:
         json.dump(sorted_feed, f, indent=2, default=str)
+
+    # The project directory as data, for other tools (the Relational Tech
+    # MCP server reads it to answer "who else is building this?")
+    directory = build_directory(repos, datetime.now(timezone.utc).isoformat())
+    with open(os.path.join(SITE_DIR, "projects.json"), "w") as f:
+        json.dump(directory, f, indent=2, default=str)
 
     logger.info(f"  Site generated with {len(sorted_feed)} feed entries, {len(projects)} projects")
 
