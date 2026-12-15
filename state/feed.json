@@ -3811,5 +3811,40 @@
       "community-onboarding"
     ],
     "matches": []
+  },
+  {
+    "id": "the-sunset-wave-commit-53be9dcf",
+    "timestamp": "2026-12-14T21:20:32+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "The Sunset Wave",
+      "full_name": "The-Relational-Technology-Project/sunset-wave-host-map",
+      "url": "https://github.com/The-Relational-Technology-Project/sunset-wave-host-map",
+      "neighborhood": "The Sunset, San Francisco",
+      "builder": "Sunset Social Club",
+      "description": "A host map for a day of neighbor gatherings: 400 blocks, one afternoon, hosted by the neighbors."
+    },
+    "change": {
+      "type": "commit",
+      "title": "Make host sign-up email-first with phone backup and send the new welcome email\n\nCo-authored-by: josh",
+      "url": "https://github.com/The-Relational-Technology-Project/sunset-wave-host-map/commit/53be9dcf5589db279910fa32478d0284654ae304",
+      "significance": "mention"
+    },
+    "summary": "The Sunset Wave updated its host sign-up flow so that email is now the primary way neighbors register to host a block gathering, with phone as a backup option. This makes it easier for more people to sign up in the way that works best for them, and new hosts now automatically receive a welcome email to help them feel connected from the start. Other builders running sign-up flows for neighborhood hosts or volunteers may find this pattern useful for balancing reach and accessibility.",
+    "tags": [
+      "host-signup",
+      "onboarding",
+      "email",
+      "neighbor-gatherings",
+      "host-network",
+      "block-parties"
+    ],
+    "matches": [
+      {
+        "repo": "antler-browser/local-first-auth",
+        "builder": "Local First Auth",
+        "reason": "Listed interest in: onboarding"
+      }
+    ]
   }
 ]
