@@ -1,5 +1,71 @@
 [
   {
+    "id": "knowy--a-neighborhood-agent-pr-merged-25",
+    "timestamp": "2026-12-15T06:56:53+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "Knowy: a neighborhood agent",
+      "full_name": "The-Relational-Technology-Project/neighborhood-agent",
+      "url": "https://github.com/The-Relational-Technology-Project/neighborhood-agent",
+      "neighborhood": "Outer Sunset, San Francisco",
+      "builder": "Relational Technology Project with Outer Sunset neighbors",
+      "description": "An AI agent that acts on behalf of a place, not a person. Neighbors ask it anything, it answers from public neighborhood notes with sources, and every change it drafts waits for a steward. The code takes a place's notes as config, so any place can run its own: a house, a block, a co-op, a neighborhood."
+    },
+    "change": {
+      "type": "pr_merged",
+      "title": "A Knowy for the Civic Commons: a place that is not a neighborhood",
+      "url": "https://github.com/The-Relational-Technology-Project/neighborhood-agent/pull/25",
+      "significance": "highlight"
+    },
+    "summary": "Knowy can now serve a second kind of place: the Civic Commons, a shared public resource space that is not a neighborhood. This means the agent's core pattern, answering questions from a place's own notes with sources and human review before anything is sent, can now extend to libraries, commons, and other civic institutions that hold public knowledge. Builders working on place-based tools will find a reusable pattern here: a place can bring its own behavior and data, and the shared rules around citation, privacy, and steward approval stay fixed underneath.",
+    "tags": [
+      "place-based-ai",
+      "civic-commons",
+      "stewardship",
+      "resource-directory",
+      "neighborhood-agent",
+      "open-data"
+    ],
+    "matches": [],
+    "contributor": {
+      "login": "joshnesbit",
+      "url": "https://github.com/joshnesbit"
+    }
+  },
+  {
+    "id": "knowy--a-neighborhood-agent-readme-update-2026-12-15",
+    "timestamp": "2026-12-15T06:07:57+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "Knowy: a neighborhood agent",
+      "full_name": "The-Relational-Technology-Project/neighborhood-agent",
+      "url": "https://github.com/The-Relational-Technology-Project/neighborhood-agent",
+      "neighborhood": "Outer Sunset, San Francisco",
+      "builder": "Relational Technology Project with Outer Sunset neighbors",
+      "description": "An AI agent that acts on behalf of a place, not a person. Neighbors ask it anything, it answers from public neighborhood notes with sources, and every change it drafts waits for a steward. The code takes a place's notes as config, so any place can run its own: a house, a block, a co-op, a neighborhood."
+    },
+    "change": {
+      "type": "readme_update",
+      "title": "README updated",
+      "url": "https://github.com/The-Relational-Technology-Project/neighborhood-agent/commit/85db86aeb4e2a240655d213571262752121c6161",
+      "significance": "highlight"
+    },
+    "summary": "Knowy can now serve places beyond neighborhoods: shared libraries, civic commons, and other community institutions can plug in their own notes and behavior to run their own version of the agent. This opens the model up to any group that maintains a shared body of knowledge and wants a steward-reviewed, source-credited way for people to explore and contribute to it. The Civic Commons is live as the first example, with its own notes, sources, and contribution flow that routes suggested additions to a review queue.",
+    "tags": [
+      "place-based-ai",
+      "shared-library",
+      "civic-commons",
+      "stewardship",
+      "contribution-workflow",
+      "open-infrastructure"
+    ],
+    "matches": [],
+    "contributor": {
+      "login": "claude",
+      "url": "https://github.com/claude"
+    }
+  },
+  {
     "id": "the-sunset-wave-commit-53be9dcf",
     "timestamp": "2026-12-14T21:20:32+00:00",
     "entry_type": "change",
