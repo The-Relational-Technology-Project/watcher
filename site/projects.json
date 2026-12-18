@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T21:35:46.569267+00:00",
+  "generated_at": "2026-12-18T14:31:00.084356+00:00",
   "about": "Projects in the relational tech network (public repos with the relational-tech topic). `connect` is present only where the builder added a connect: block to .reltech.yml asking to be reachable by other builders. Reach people the way they asked, for the reason they gave; do not harvest.",
   "projects": [
     {
@@ -140,6 +140,12 @@
         "studio_name": "Relational Tech Studio",
         "note": "Built within Relational Tech Studio, with Relational Builder."
       }
+    },
+    {
+      "name": "relational-builder",
+      "full_name": "The-Relational-Technology-Project/relational-builder",
+      "url": "https://github.com/The-Relational-Technology-Project/relational-builder",
+      "description": "Open-source, web-based app builder for relational technology - tools that strengthen neighborhood connection, care, civic information, and local resilience."
     },
     {
       "name": "sunset-commons-map",

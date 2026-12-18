@@ -1,5 +1,53 @@
 [
   {
+    "id": "welcome-relational-builder",
+    "timestamp": "2026-12-18T14:28:53.731050+00:00",
+    "entry_type": "welcome",
+    "repo": {
+      "name": "relational-builder",
+      "full_name": "The-Relational-Technology-Project/relational-builder",
+      "url": "https://github.com/The-Relational-Technology-Project/relational-builder",
+      "neighborhood": null,
+      "builder": null,
+      "description": "Open-source, web-based app builder for relational technology - tools that strengthen neighborhood connection, care, civic information, and local resilience."
+    },
+    "summary": "Welcome to the network, relational-builder! \ud83c\udf89 This open-source, web-based app builder is here to make it easier for anyone to create tools that strengthen neighborhood connection, care, civic information, and local resilience. We're so glad to have this project in the community and can't wait to see what gets built with it.",
+    "tags": [],
+    "matches": []
+  },
+  {
+    "id": "relational-builder-commit-group-74c20c7c",
+    "timestamp": "2026-12-17T22:22:12+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "relational-builder",
+      "full_name": "The-Relational-Technology-Project/relational-builder",
+      "url": "https://github.com/The-Relational-Technology-Project/relational-builder",
+      "neighborhood": null,
+      "builder": null,
+      "description": "Open-source, web-based app builder for relational technology - tools that strengthen neighborhood connection, care, civic information, and local resilience."
+    },
+    "change": {
+      "type": "commit_group",
+      "title": "2 commits by claude",
+      "url": "https://github.com/The-Relational-Technology-Project/relational-builder/commit/5dc771528322b2b5efac15ab467a7a4a2adead5a",
+      "significance": "mention"
+    },
+    "summary": "Two small but meaningful improvements landed in relational-builder this week: a bug fix that keeps your typed prompt intact when you attach a CSV file, and new documentation exploring how local apps could be published through app stores. The bug fix means builders won't lose their work mid-flow during a common task, and the publishing docs open up a conversation about how neighborhood tools might reach more residents through familiar distribution channels.",
+    "tags": [
+      "app-builder",
+      "documentation",
+      "developer-experience",
+      "distribution",
+      "community-tools"
+    ],
+    "matches": [],
+    "contributor": {
+      "login": "claude",
+      "url": "https://github.com/claude"
+    }
+  },
+  {
     "id": "knowy--a-neighborhood-agent-commit-group-b415fa4e",
     "timestamp": "2026-12-16T21:31:03+00:00",
     "entry_type": "change",
@@ -39,6 +87,38 @@
     }
   },
   {
+    "id": "relational-builder-commit-group-116226a3",
+    "timestamp": "2026-12-16T19:46:26+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "relational-builder",
+      "full_name": "The-Relational-Technology-Project/relational-builder",
+      "url": "https://github.com/The-Relational-Technology-Project/relational-builder",
+      "neighborhood": null,
+      "builder": null,
+      "description": "Open-source, web-based app builder for relational technology - tools that strengthen neighborhood connection, care, civic information, and local resilience."
+    },
+    "change": {
+      "type": "commit_group",
+      "title": "2 commits by claude",
+      "url": "https://github.com/The-Relational-Technology-Project/relational-builder/commit/cc5644b083420d179da47468fde52c0a2b31238f",
+      "significance": "mention"
+    },
+    "summary": "The relational-builder app got visual and navigation updates: its look now feels more grounded and place-based, moving away from generic styling, and story titles on the story wall now link directly to their source when no internal page exists. This helps communities present their tools with a distinct local identity, and makes it easier for people to follow a story back to where it came from without hitting a dead end.",
+    "tags": [
+      "design",
+      "navigation",
+      "storytelling",
+      "community-identity",
+      "app-builder"
+    ],
+    "matches": [],
+    "contributor": {
+      "login": "claude",
+      "url": "https://github.com/claude"
+    }
+  },
+  {
     "id": "knowy--a-neighborhood-agent-readme-update-2026-12-16",
     "timestamp": "2026-12-16T19:28:20+00:00",
     "entry_type": "change",
@@ -72,6 +152,39 @@
         "reason": "Listed interest in: onboarding"
       }
     ],
+    "contributor": {
+      "login": "claude",
+      "url": "https://github.com/claude"
+    }
+  },
+  {
+    "id": "relational-builder-commit-group-ac234f78",
+    "timestamp": "2026-12-15T23:12:58+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "relational-builder",
+      "full_name": "The-Relational-Technology-Project/relational-builder",
+      "url": "https://github.com/The-Relational-Technology-Project/relational-builder",
+      "neighborhood": null,
+      "builder": null,
+      "description": "Open-source, web-based app builder for relational technology - tools that strengthen neighborhood connection, care, civic information, and local resilience."
+    },
+    "change": {
+      "type": "commit_group",
+      "title": "5 commits by claude",
+      "url": "https://github.com/The-Relational-Technology-Project/relational-builder/commit/715ed0976eb78ec11ee040a050b75d52334c6b10",
+      "significance": "highlight"
+    },
+    "summary": "Relational Builder added a set of features that help builders find, join, and collaborate with each other: studio spaces where build days can grow into ongoing rooms, a connect dialog for reaching other builders, and shared norms for how tools in the ecosystem introduce themselves to one another. This infrastructure makes it easier for people building neighborhood technology to work alongside each other, share what their tools can do, and coordinate across projects. The configuration travels with the code, so new contributors can get oriented quickly.",
+    "tags": [
+      "builder-tools",
+      "collaboration",
+      "ecosystem",
+      "open-source",
+      "developer-experience",
+      "community-infrastructure"
+    ],
+    "matches": [],
     "contributor": {
       "login": "claude",
       "url": "https://github.com/claude"
@@ -177,6 +290,77 @@
         "reason": "Listed interest in: onboarding"
       }
     ]
+  },
+  {
+    "id": "relational-builder-commit-a32e7a34",
+    "timestamp": "2026-12-14T16:55:03+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "relational-builder",
+      "full_name": "The-Relational-Technology-Project/relational-builder",
+      "url": "https://github.com/The-Relational-Technology-Project/relational-builder",
+      "neighborhood": null,
+      "builder": null,
+      "description": "Open-source, web-based app builder for relational technology - tools that strengthen neighborhood connection, care, civic information, and local resilience."
+    },
+    "change": {
+      "type": "commit",
+      "title": "Sunset Apps demos: zine look for the library, Outer Sunset look for the map\n\nCo-Authored-By: Claude ",
+      "url": "https://github.com/The-Relational-Technology-Project/relational-builder/commit/a32e7a346ba664e2fa42de2fd638000414926830",
+      "significance": "mention"
+    },
+    "summary": "The relational-builder project added two new demo apps tailored to the Outer Sunset neighborhood: a library tool with a zine-inspired visual style and a local map with a look drawn from the neighborhood's own aesthetic. These demos show other builders how the platform can be styled to feel native to a specific place and community, rather than generic. Teams building neighborhood tools can use these as starting points or inspiration for giving their own apps a local identity.",
+    "tags": [
+      "demo",
+      "neighborhood-identity",
+      "local-map",
+      "community-library",
+      "design",
+      "place-based"
+    ],
+    "matches": [],
+    "contributor": {
+      "login": "claude",
+      "url": "https://github.com/claude"
+    }
+  },
+  {
+    "id": "relational-builder-commit-ec950363",
+    "timestamp": "2026-12-14T03:55:37+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "relational-builder",
+      "full_name": "The-Relational-Technology-Project/relational-builder",
+      "url": "https://github.com/The-Relational-Technology-Project/relational-builder",
+      "neighborhood": null,
+      "builder": null,
+      "description": "Open-source, web-based app builder for relational technology - tools that strengthen neighborhood connection, care, civic information, and local resilience."
+    },
+    "change": {
+      "type": "commit",
+      "title": "Sunset Apps: two demos of a neighborhood app store (map, library)\n\nSingle-file prototypes of how a p",
+      "url": "https://github.com/The-Relational-Technology-Project/relational-builder/commit/ec950363c38647d0fab644c2a50954b3db603edd",
+      "significance": "highlight"
+    },
+    "summary": "Two prototype demos show what a neighborhood app store could look like: an interactive map with pins and address search, and a library organizing local tools by community need. Both feature a scripted concierge character named Knowy and posted office hours, giving builders a concrete starting point for helping neighbors discover the relational tech their community has made. These single-file prototypes are designed to be easy to study and adapt.",
+    "tags": [
+      "app-discovery",
+      "neighborhood-tools",
+      "prototyping",
+      "community-map",
+      "onboarding"
+    ],
+    "matches": [
+      {
+        "repo": "antler-browser/local-first-auth",
+        "builder": "Local First Auth",
+        "reason": "Listed interest in: onboarding"
+      }
+    ],
+    "contributor": {
+      "login": "claude",
+      "url": "https://github.com/claude"
+    }
   },
   {
     "id": "the-sunset-wave-commit-56896336",
