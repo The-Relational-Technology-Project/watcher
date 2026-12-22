@@ -1,5 +1,37 @@
 [
   {
+    "id": "relational-builder-commit-05595749",
+    "timestamp": "2026-12-22T18:17:47+00:00",
+    "entry_type": "change",
+    "repo": {
+      "name": "relational-builder",
+      "full_name": "The-Relational-Technology-Project/relational-builder",
+      "url": "https://github.com/The-Relational-Technology-Project/relational-builder",
+      "neighborhood": null,
+      "builder": null,
+      "description": "Open-source, web-based app builder for relational technology - tools that strengthen neighborhood connection, care, civic information, and local resilience."
+    },
+    "change": {
+      "type": "commit",
+      "title": "Terms: what you build is yours to run, and the Builder is provided as is\n\nMakes the operator idea ex",
+      "url": "https://github.com/The-Relational-Technology-Project/relational-builder/commit/05595749a0f2f12c6b104a9ff94e8a20c389611a",
+      "significance": "highlight"
+    },
+    "summary": "Relational Builder has published terms that make clear builders own and operate what they create: once a tool goes live for community members, the person who built it is responsible for how it works and how it handles people's information. This matters for neighborhood builders who want to understand their role and their community members' rights before launching a tool. It's a meaningful step toward making the governance of community tech as thoughtful as the tech itself.",
+    "tags": [
+      "governance",
+      "terms-of-service",
+      "data-stewardship",
+      "operator-accountability",
+      "open-source"
+    ],
+    "matches": [],
+    "contributor": {
+      "login": "claude",
+      "url": "https://github.com/claude"
+    }
+  },
+  {
     "id": "knowy--a-neighborhood-agent-pr-merged-26",
     "timestamp": "2026-12-18T20:51:30+00:00",
     "entry_type": "change",
