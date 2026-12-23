@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T15:19:30.691440+00:00",
+  "generated_at": "2026-12-23T22:22:29.330812+00:00",
   "about": "Projects in the relational tech network (public repos with the relational-tech topic). `connect` is present only where the builder added a connect: block to .reltech.yml asking to be reachable by other builders. Reach people the way they asked, for the reason they gave; do not harvest.",
   "projects": [
     {
